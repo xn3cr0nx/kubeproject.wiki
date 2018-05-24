@@ -1,5 +1,3 @@
-# Kubernetes The Hard Way
-
 ## Networking
 
 k8s assumes pods can communicate with other pods, regardless of which host they land on
