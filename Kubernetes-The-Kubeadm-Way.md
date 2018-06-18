@@ -87,3 +87,5 @@ So that's it! Everything here is a summary of what we did in the hard way path. 
   `kubectl --kubeconfig ./admin.conf get nodes`
 
 Notice that with kubeadm you create a single master, that became the single point of failure of the cluster
+
+Next section: [Kubernetes The Kubespray Way](https://github.com/xn3cr0nx/kubeproject/wiki/Kubernetes-The-Kubespray-Way)
