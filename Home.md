@@ -11,14 +11,11 @@ I'm going to split different techniques explanation across different docs.
 
 * The provisioning and building of the cluster is explained in decreasing difficulty across these files:
 
-  * [kubernetes-the-hard-way](https://github.com/xn3cr0nx/kubeproject/blob/master/docs/kubernetes-the-hard-way.md)
-  * [kubernetes-the-kubeadm-way](https://github.com/xn3cr0nx/kubeproject/blob/master/docs/kubernetes-the-kubeadm-way.md)
-  * [kubernetes-the-kubespray-way](https://github.com/xn3cr0nx/kubeproject/blob/master/docs/kubernetes-the-kubespray-way.md)
+  * [Kubernetes The Hard Way](https://github.com/xn3cr0nx/kubeproject/blob/master/docs/kubernetes-the-hard-way.md)
+  * [Kubernetes The Kubeadm Way](https://github.com/xn3cr0nx/kubeproject/blob/master/docs/kubernetes-the-kubeadm-way.md)
+  * [Kubernetes The Kubespray Way](https://github.com/xn3cr0nx/kubeproject/blob/master/docs/kubernetes-the-kubespray-way.md)
 
-* After the provisioning I'm going to create a sample application running in Docker containers:
+* After the provisioning I'm going to create a sample WordPress website running in Docker containers:
 
-  * containerizing-the-app
-
-* Deploying of the application and configuration of logging and monitoring addons via different ways:
-  * deploying-from-scratch
-  * deploying-with-helm-charts
+  * [Helm](https://github.com/xn3cr0nx/kubeproject/blob/master/docs/helm.md)
+  * [Deploying WordPress with Helm](https://github.com/xn3cr0nx/kubeproject/blob/master/docs/deploying-wordpress-with-helm.md)
