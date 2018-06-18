@@ -22,3 +22,5 @@ Real production apps span multiple containers. Those containers must be deployed
 
 All Rights Reserved © 2018 Red Hat, Inc©.
 All rights reserved © 2018 The Linux Foundation®.
+
+Next Section: [Kubernetes The Hard Way](https://github.com/xn3cr0nx/kubeproject/wiki/Kubernetes-The-Hard-Way)
