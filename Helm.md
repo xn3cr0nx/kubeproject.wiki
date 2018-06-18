@@ -30,3 +30,5 @@ Happy Helming!
 To check that everything works fine launch `helm version` and check that client and tiller versions are the same. In this case you are ready to create your Kubernetes application using Helm.
 
 > if you need to update Tiller launch `helm init upgrade`
+
+Next section: [Deploying WordPress with Helm](https://github.com/xn3cr0nx/kubeproject/wiki/Deploying-WordPress-with-Helm)
