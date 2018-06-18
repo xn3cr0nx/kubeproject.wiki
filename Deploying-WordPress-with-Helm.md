@@ -35,7 +35,7 @@ To visit the website you need to catch the ip:
 `echo http://$NODE_IP:$NODE_PORT/admin`
 
 In the end you should have a result like this (obtained with `kubectl get all --all-namespaces`:
-![Final Result](/assets/final_result.png)
+![Final Result](https://github.com/xn3cr0nx/kubeproject/blob/master/assets/final_result.png)
 
 ## Scaling
 
