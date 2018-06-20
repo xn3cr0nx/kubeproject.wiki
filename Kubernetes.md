@@ -1,5 +1,3 @@
-# Kubernetes
-
 ## Docker Limits
 
 Docker, by itself, is very good at managing single containers. When you start using more and more containers and containerized apps, broken down into hundreds of pieces, management and orchestration can get very difficult. Eventually, you need to take a step back and group containers to deliver services, networking, security, telemetry, etc. across all of your containers. That's where Kubernetes comes in.
