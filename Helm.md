@@ -1,5 +1,3 @@
-# Helm
-
 Helm is a package manager for Kubernetes (we can think about it as well as apt for Linux or npm for NodeJS).  
 Helm helps you to manage Kubernetes applications (define, install, upgrade)
 
