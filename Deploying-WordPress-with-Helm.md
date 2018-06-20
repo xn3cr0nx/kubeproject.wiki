@@ -1,5 +1,3 @@
-# Deploying WordPress with Helm
-
 ![Kubernetes WordPress](https://cdn.deliciousbrains.com/content/uploads/2017/08/10131149/db-WPKubernetesCluster-1540x748.jpg)
 
 ## RBAC fix
