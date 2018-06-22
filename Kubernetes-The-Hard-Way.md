@@ -23,15 +23,15 @@ Docker is a "pod container" which holds the network namespace open while "app co
 The Container Network Interface (CNI) defines how the different nodes and their workloads should communicate
 SDN = software-defined networking, novel approach to cloud computing that facilitates network management
 
-* ACI: (Cisco Apoplication Centric Infrastructure) intergrated overlay and undelay SDN solution that supports containers, VMs and bare metal servers
+* ACI: (Cisco Application Centric Infrastructure) integrated overlay and underlay SDN solution that supports containers, VMs and bare metal servers
 * Big Cloud Fabric from Big Switch Networks: cloud native networking architecture, designed to run Kubernetes in private cloud/on-premise environments. With this is possible to connect container orchestration system (k8s, openshift, swarm..) along side with VM orchestration system (VMware, openstack..)
 * Cilium: open source software for providing and transparently securing network connectivity between application containers.
 * Contiv: provides configurable networking for variuous use cases and open source
 * Contrail: truly open multi-cloud network virtualization and policy management platform
 * Flannel: simple overlay network that satisfies the K8S requirements
-* GCE: (Google Compute Engine) The result of all this (a lot of shit wrote above) is that all Pods can reach each other and can egress traffic to the internet
+* GCE: (Google Compute Engine) The result of all this (solutions wrote above) is that all Pods can reach each other and can egress traffic to the internet
 * Kube-Router: purpose-built networking solution for K8S that aims to provide high performance and operational simplicity
-* L2 networks and linux bridging: you can do something like GCE (geek geek geek)
+* L2 networks and linux bridging: you can do something like GCE
 * Multus: multi CNI plugin to support multi networking feature in k8s using CRD based network objects in k8s (multi supports eg Flannel, DHCP, Macvlan) and 3rd party plugins (Calico, Weave Cilium, Contiv)
 * VMware NSX-T: network virtualization and security platform can provide network virtualization for multi-cloud and multi-hypervisor environment, focus on emerging application frameworks and architectures with heterogeneous endpoints and technology stacks
 * Nuage Networks VCS: (Virtualized Cloud Services) highly scalable policy-based software-defined networking (SDN) platform. Uses overlays to provide seamless policy-based networking between K8S Pods and non-Kubernetes environements (VMs and bare metal servers)
@@ -44,14 +44,13 @@ SDN = software-defined networking, novel approach to cloud computing that facili
 
 ### Network Policies
 
-Specification of how groups of pods are allowd to communicate with each other and other network endpoints
-NetworkPolicy resources use labels to select pods and define rules which specify what traffic is allowed to the selected pods.
-Are implemented by the network plugin
+Specifications of how groups of pods are allowed to communicate with each other and other network endpoints.
+NetworkPolicy resources use labels to select pods and define rules which specify what traffic is allowed to the selected pods. NetworkPolicy is implemented by the network plugin.
 When a NetworkPolicy select a particular pod, that pod will reject any connections that are not allowed by any NetworkPolicy, the pod becames isolated. By default they're non-isolated, accepting traffic from any source.
 
 ### Virtual Private Cloud Network
 
-You should create VPC Newtork, in DO this doesn't seam to be possible
+You should create VPC Newtork, in DO (Digital Ocean) this doesn't seam to be possible
 Start using Google Cloud Engine
 
 ## Provisioning
