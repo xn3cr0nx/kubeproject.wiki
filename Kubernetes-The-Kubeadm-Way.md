@@ -13,7 +13,7 @@ The kubeadm tool requires the following machines running one of Ubuntu 16.04+, H
 In this case I'm going to set a machine for the master and two nodes for workers.
 Each instance should be created and setted up as for the hard way doc, this means the Provisioning section.
 
-* Create VPC, subnet and firewall\*rules as before
+* Create VPC, subnet and firewall rules as before
 * Create master:
 
 ```bash
