@@ -112,7 +112,7 @@ They provide the cluster's control plane. They make global decision about the cl
 * etcd: consistent and high-available key value store used as k8s' backing store for all cluster data
 * kube-scheduler: component on the master that watches newly created pods that have no node assigned and select a node for them to run on
 * kube-controller-manager: component on the master that runs controllers
-  (_controllers_: a control loop that watched the shared state of the cluster trough the apiserver and makes changes attempting to move the current state toward teh desired state)
+  (_controllers_: a control loop that watched the shared state of the cluster through the apiserver and makes changes attempting to move the current state toward the desired state)
   * Node Controller: responsible for noticing and responding when nodes go down
   * Replication Controller: responsible for maintaining the correct number of pods for every replication controller object in the system
   * Endpoints Controller: populates the Endpoints object (joins Services & Pods)
