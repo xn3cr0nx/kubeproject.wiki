@@ -1,4 +1,4 @@
-The entire kubernetes the hard way setup can be automated trough scripts. Kubeadm aimed this result setting great part of the provisioning from the hard way with just some commands.
+The entire kubernetes the hard way setup can be automated through scripts. Kubeadm aimed this result setting great part of the provisioning from the hard way with just some commands.
 kubeadm is a toolkit that helps you bootstrap a best-practice Kubernetes cluster in an easy, reasonably secure and extensible way.
 It by design does not install a networking solution for you, which means you have to install a third-party CNI-compliant networking solution yourself using kubectl apply.
 kubeadm aims to set up a minimum viable cluster that pass the Kubernetes Conformance tests, but installing other addons than really necessary for a functional cluster is out of scope.
