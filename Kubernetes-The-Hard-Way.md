@@ -4,8 +4,7 @@ k8s assumes pods can communicate with other pods, regardless of which host they 
 
 ### Docker model
 
-"normal" -> host-private networking: virtual bridge called docker0 and allocates a subnet from one of the private address blocks defined in RFC1918 (Address Allocation for Private Internets).
-Virtual Ethernet device (veth) for each container which is attached to the bridge. Veth is mapped to appears as eth0 in the container using Linux namespaces and is given an IP address from the bridge's address range ==> containers can talk to other containers only if they are on the same machine(same virtual bridge).
+"normal" -> host-private networking: creates a virtual bridge called docker0 by default and allocates a subnet from one of the private address blocks defined in RFC1918 (Address Allocation for Private Internets) for that bridge. It allocates a Virtual Ethernet device (veth) for each container which is attached to the bridge. Veth is mapped to appears as eth0 in the container using Linux namespaces and is given an IP address from the bridge's address range ==> containers can talk to other containers only if they are on the same machine(same virtual bridge).
 To comunicate across nodes, there must be allocated ports on the machine's own IP address, which are the forwarded or proxied to the containers.
 
 ### Kubernetes model
@@ -14,9 +13,10 @@ Imposes fundamental requirements on any networking implementation:
 
 * all containers(Pods) can communicate with all other containers(Pods) without NAT
 * all nodes can communicate with all containers(Pods) (and vice-versa) without NAT
-* the IP that a container(Pod) sees itself as is the same IP that others see it as
-  Containers within a Pod share their network namespaces including IP address => "IP-per-pod" model
-  Docker is a "pod container" which holds the network namespace open while "app containers" join that namespace with Docker's --net=container:<id> function
+* the IP that a container(Pod) sees itself as is the same IP that others see it as.
+
+Containers within a Pod share their network namespaces including IP address, called "IP-per-pod" model.
+Docker is a "pod container" which holds the network namespace open while "app containers" join that namespace with Docker's --net=container:<id> function
 
 ### Implementations (A lot of solutions)
 
